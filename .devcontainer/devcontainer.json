@@ -1,0 +1,10 @@
+{
+  "postStartCommand": "bash deployment/self-host/start-nod.sh",
+  "forwardPorts": [4311],
+  "portsAttributes": {
+    "4311": {
+      "label": "Nod",
+      "visibility": "public"
+    }
+  }
+}
